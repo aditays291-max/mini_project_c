@@ -1,0 +1,22 @@
+# Smart Warehouse Grid Locator
+
+A simple Java OOP project that stores items in a 2D warehouse grid and searches them by item ID.
+
+## Features
+- Grid-based storage using `GridItem[][]`
+- Encapsulated item model
+- Search by item ID using nested loops
+- Safe handling of empty grid cells
+- Console demo output
+
+## How to run
+
+```bash
+javac *.java
+java Main
+```
+
+## Example
+- `I101` -> Row 0, Column 0
+- `I102` -> Row 1, Column 2
+- `I999` -> Not found
